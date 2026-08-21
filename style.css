@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #0b0c10;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+.header {
+  background-color: #1f2833;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #333;
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #fff;
+  text-decoration: none;
+}
+.logo span { color: #66fcf1; }
+
+.nav-link {
+  color: #c5c6c7;
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: 500;
+}
+.nav-link:hover { color: #66fcf1; }
+
+.btn-primary {
+  background: #66fcf1;
+  color: #0b0c10;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* HERO */
+.hero {
+  padding: 100px 0;
+  text-align: center;
+  background: linear-gradient(rgba(11,12,16,0.85), rgba(11,12,16,0.95)), url('https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1350&q=80') center/cover;
+}
+.hero h1 { font-size: 2.8rem; margin-bottom: 20px; }
+.hero p { font-size: 1.2rem; color: #c5c6c7; margin-bottom: 30px; }
+.hero-buttons { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+
+.btn-hero {
+  padding: 15px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-kinetic { background: #45a29e; color: #fff; }
+.btn-artdeshine { background: #e63946; color: #fff; }
+
+/* SERVICIOS */
+.servicios-section { padding: 80px 0; }
+.section-title { text-align: center; font-size: 2.2rem; margin-bottom: 40px; color: #66fcf1; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+
+.service-card {
+  background: #1f2833;
+  padding: 30px;
+  border-radius: 10px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.border-kinetic { border-top: 4px solid #45a29e; }
+.border-artdeshine { border-top: 4px solid #e63946; }
+
+.card-tag { display: inline-block; padding: 4px 12px; background: #45a29e; color: #fff; font-size: 0.8rem; border-radius: 4px; margin-bottom: 15px; width: fit-content; }
+.tag-artdeshine { background: #e63946; }
+
+.service-card h3 { font-size: 1.5rem; margin-bottom: 15px; }
+.service-card p { color: #c5c6c7; margin-bottom: 20px; font-size: 0.95rem; }
+.service-card ul { list-style: none; margin-bottom: 25px; flex-grow: 1; }
+.service-card li { margin-bottom: 10px; color: #e5e5e5; }
+
+.card-actions { display: flex; flex-direction: column; gap: 10px; }
+
+.btn-card { display: block; text-align: center; background: #66fcf1; color: #0b0c10; padding: 12px; border-radius: 5px; text-decoration: none; font-weight: 600; margin-bottom: 10px; }
+.btn-wa-card { display: block; text-align: center; background: #25d366; color: #fff; padding: 12px; border-radius: 5px; text-decoration: none; font-weight: 600; }
+
+/* FORMULARIO */
+.agendar-section { padding: 80px 0; background: #11141a; }
+.section-subtitle { text-align: center; color: #c5c6c7; margin-bottom: 40px; }
+.booking-wrapper { max-width: 600px; margin: 0 auto; background: #1f2833; padding: 40px; border-radius: 10px; }
+
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; color: #c5c6c7; font-size: 0.9rem; }
+.form-group input, .form-group select { width: 100%; padding: 12px; background: #0b0c10; border: 1px solid #45a29e; color: #fff; border-radius: 5px; }
+
+.btn-submit { width: 100%; padding: 15px; background: #66fcf1; border: none; color: #0b0c10; font-weight: 700; font-size: 1rem; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+.btn-submit:hover { background: #45a29e; color: #fff; }
+
+/* WHATSAPP FLOTANTE */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 25px;
+  right: 25px;
+  background-color: #25d366;
+  border-radius: 50px;
+  text-align: center;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+

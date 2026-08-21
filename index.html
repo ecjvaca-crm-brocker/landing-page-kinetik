@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kinetic Motor Studio | Detailing & Mantenimiento Automotriz</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">KINETIC <span>MOTOR STUDIO</span></a>
+      <nav>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#agendar" class="btn-primary">Agendar Cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Cuidado y Estética Automotriz de Alto Nivel</h1>
+      <p>Selecciona la línea de servicio que tu vehículo necesita y agenda tu cita en minutos.</p>
+      
+      <div class="hero-buttons">
+        <a href="#servicios" class="btn-hero btn-kinetic">Kinetic Detail & Mantenimiento</a>
+        <a href="#servicios" class="btn-hero btn-artdeshine">ArtDeshine / AutoStudio Cerámicos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE SERVICIOS -->
+  <section id="servicios" class="servicios-section">
+    <div class="container">
+      <h2 class="section-title">Nuestras Líneas de Servicio</h2>
+      
+      <div class="services-grid">
+        <!-- Servicio 1: Kinetic Motor Studio -->
+        <div class="service-card border-kinetic">
+          <div class="card-tag">Kinetic Motor Studio</div>
+          <h3>Detailing & Mantenimiento General</h3>
+          <p>Mantenimiento preventivo, limpieza profunda de interiores, corrección ligera de pintura y cuidado mecánico esencial.</p>
+          <ul>
+            <li>✓ Limpieza detallada de motor e interiores</li>
+            <li>✓ Mantenimiento preventivo de rutina</li>
+            <li>✓ Encerado y desinfección integral</li>
+          </ul>
+          <a href="#agendar" onclick="seleccionarServicio('Kinetic Detail & Mantenimiento')" class="btn-card">Agendar Mantenimiento</a>
+        </div>
+
+        <!-- Servicio 2: ArtDeshine / AutoStudio -->
+        <div class="service-card border-artdeshine">
+          <div class="card-tag tag-artdeshine">ArtDeshine / AutoStudio</div>
+          <h3>Protección Cerámica & Corrección Premium</h3>
+          <p>Tratamientos cerámicos y grafeno de grado profesional ArtDeshine. Protección duradera, brillo extremo e hidrofobia superior.</p>
+          <ul>
+            <li>✓ Recubrimientos Cerámicos y Grafeno ArtDeshine</li>
+            <li>✓ Corrección de pintura multinivel</li>
+            <li>✓ Protección PPF y restauración estética</li>
+          </ul>
+          <div class="card-actions">
+            <a href="#agendar" onclick="seleccionarServicio('ArtDeshine Coating')" class="btn-card">Agendar Servicio Premium</a>
+            <a href="https://wa.me/593995806811?text=Hola,%20deseo%20asesoría%20sobre%20los%20servicios%20ArtDeshine%20/%20AutoStudio" target="_blank" rel="noopener noreferrer" class="btn-wa-card">
+              Consultar por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE AGENDAMIENTO & HUBSPOT CRM -->
+  <section id="agendar" class="agendar-section">
+    <div class="container">
+      <h2 class="section-title">Reserva tu Cita</h2>
+      <p class="section-subtitle">Completa el formulario y tu reserva se registrará inmediatamente en nuestro sistema.</p>
+
+      <div class="booking-wrapper">
+        <!-- FORMULARIO DIRECTO INTEGRADO -->
+        <form id="bookingForm" class="booking-form">
+          <div class="form-group">
+            <label>Nombre y Apellido</label>
+            <input type="text" name="firstname" placeholder="Ej. Juan Pérez" required>
+          </div>
+          
+          <div class="form-group">
+            <label>Teléfono / WhatsApp</label>
+            <input type="tel" name="phone" placeholder="+593 99 999 9999" required>
+          </div>
+
+          <div class="form-group">
+            <label>Correo Electrónico</label>
+            <input type="email" name="email" placeholder="correo@ejemplo.com" required>
+          </div>
+
+          <div class="form-group">
+            <label>Línea de Servicio Deseada</label>
+            <select name="servicio_interes" id="servicio_select" required>
+              <option value="">-- Selecciona un servicio --</option>
+              <option value="Kinetic Detail & Mantenimiento">Kinetic Motor Studio (Detailing/Mantenimiento)</option>
+              <option value="ArtDeshine Coating">ArtDeshine / AutoStudio (Tratamientos Cerámicos)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Modelo y Año del Vehículo</label>
+            <input type="text" name="vehiculo" placeholder="Ej. Chevrolet Sail 2020" required>
+          </div>
+
+          <button type="submit" class="btn-submit">Confirmar y Agendar Cita</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTÓN FLOTANTE CHATBOT WHATSAPP -->
+  <a href="https://wa.me/593995806811?text=Hola!%20Estoy%20en%20kineticmotorstudio.com%20y%20deseo%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20AutoStudio%20y%20Kinetic." 
+     class="whatsapp-float" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     title="Hablar con un asesor">
+     <svg width="35" height="35" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+       <path d="M17.472 14.382C17.015 14.155 14.757 13.042 14.338 12.89C13.919 12.738 13.615 12.662 13.311 13.118C13.007 13.574 12.143 14.587 11.877 14.891C11.611 15.195 11.345 15.233 10.888 15.005C10.431 14.777 9.006 14.308 7.313 12.798C5.986 11.613 5.09 10.15 4.824 9.694C4.558 9.238 4.796 8.992 5.025 8.764C5.23 8.56 5.482 8.225 5.71 7.959C5.938 7.693 6.014 7.503 6.166 7.199C6.318 6.895 6.242 6.629 6.128 6.401C6.014 6.173 5.102 3.931 4.722 3.018C4.352 2.128 3.978 2.253 3.693 2.239C3.423 2.225 3.119 2.225 2.815 2.225C2.511 2.225 2.017 2.339 1.599 2.795C1.181 3.251 0 4.358 0 6.6C0 8.842 1.637 11.009 1.865 11.313C2.093 11.617 5.086 16.216 9.673 18.2C10.764 18.67 11.613 18.951 12.277 19.162C13.372 19.511 14.368 19.461 15.158 19.343C16.039 19.211 17.872 18.23 18.252 17.166C18.632 16.102 18.632 15.19 18.518 14.999C18.404 14.809 18.1 14.695 17.643 14.467H17.472Z" fill="white" transform="translate(2.5, 2.5)"/>
+     </svg>
+  </a>
+
+  <script>
+    function seleccionarServicio(nombreServicio) {
+      document.getElementById('servicio_select').value = nombreServicio;
+    }
+  </script>
+</body>
+</html>
